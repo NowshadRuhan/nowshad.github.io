@@ -5,6 +5,12 @@ permalink: /work-experience/
 author_profile: true
 ---
 
+- **Member of Technical Staff** (Jun 2026 – Present) <br> **[Qutwo Oy](https://qutwo.com/)** <br> _<ins>Helsinki, Finland</ins>_
+  - Technical AI project planning, proposal, and execution for next-generation AI for quantum world.
+  - MLOps infra planning and Implementation, with CDK and DAB (AWS and Databricks).
+  - Federated Learning implementation on device models.
+  - Implementation TurboQuant for compress on device model with superlink, superapp and supernode.
+
 - **AI Simulation Engineer** (Jan 2025 – March 2026) <br> **[Huawei](https://www.huawei.com/en/)** <br> _<ins>Helsinki, Finland</ins>_
   - Technical project planning, proposal, and execution for consumer electronics devices, next generation battery technology.
   - Develop AI and simulation technologies by integrating physics-based models with data-driven, transfer-learning and physics-informed machine learning approaches to improve characterization of consumer electronics devices and hybrid simulation approaches
